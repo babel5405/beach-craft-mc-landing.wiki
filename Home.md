@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/babel5405/beach-craft-mc-landing/master/beach-craft-mc-landing.png)
